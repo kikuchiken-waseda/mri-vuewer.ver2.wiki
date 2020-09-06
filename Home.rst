@@ -12,8 +12,10 @@ MRIVuewer WIKI
 
 APP: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
 
-.. contents::
-    :depth: 2
+.. toctree::
+   :maxdepth: 2
+
+   ./Usage.rst
 
 
 動作環境
