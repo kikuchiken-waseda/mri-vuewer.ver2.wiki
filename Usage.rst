@@ -9,4 +9,8 @@
 .. contents::
     :depth: 2
 
-content
+Home
+===========================
+
+.. image:: ./figs/usage/home.png
+   :align: left
