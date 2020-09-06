@@ -15,7 +15,7 @@ APP: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
 .. toctree::
    :maxdepth: 2
 
-   ./Usage.rst
+   Usage
 
 
 動作環境
