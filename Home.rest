@@ -20,8 +20,8 @@ MRIVuewer WIKI
 基本的には, 他の環境でのテストは行っていないことに注意してください.
 
 :OS: linux (Ubuntu 20.04.1 LTS)
-:メモリ: 64 GiB
-:ディスク: 2.1 TB
+:メモリ: 64 GiB
+:ディスク: 2.1 TB
 :CPU: Intel® Xeon(R) CPU E5-1620 v2 @ 3.70GHz × 8
 :GPU: GeForce GTX 1650/PCIe/SSE2
 :ブラウザ: google chrome (85.0.4183.83 64 ビット)
