@@ -1,0 +1,4 @@
+.. _MRI-Vuewer: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
+.. _ホーム画面: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
+.. _ファイル管理画面: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/mata
+.. _サイドバー: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/#drawer
