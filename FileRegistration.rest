@@ -55,13 +55,13 @@
 ここでの項は自動で特定されます.
 
 今の所, 特に問題にはなっていないですが, 念の為確認の上, 適宜修正をしてください
-各種記述に問題がない場合 "OK" ボタンをクリックします.
+各種記述に問題がない場合 "OK" ボタンをクリックします [注1]_,[注2]_.
 
+.. [注1] "戻る" ボタンをクリックした場合, 前項に戻ります
+.. [注2] "RESET" ボタンをクリックした場合, ダイアログそのものが閉じます.
 
-.. note::
-
-    "戻る" ボタンをクリックした場合, 前項に戻ります
-
-    "RESET" ボタンをクリックした場合, ダイアログそのものが閉じます.
-
-.. |plus| image:: ./figs/icons/plus-circle.png
+.. |plus| image:: ./figs/icons/plus.png
+.. _MRI-Vuewer: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
+.. _ホーム画面: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
+.. _ファイル管理画面: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/mata
+.. _サイドバー: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/#drawer
