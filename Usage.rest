@@ -17,7 +17,6 @@ MRIVuewer は特定の動画ファイルに転記情報を付与することを�
 
 .. contents::
     :depth: 2
-
 基本構成
 ===========================
 
@@ -37,6 +36,11 @@ MRIVuewer は以下の 5 つのページにより構成されています.
 .. image:: ./figs/usage/layout.png
    :align: left
 
+<Viewbox Width="48" Height="48">
+    <Canvas Width="24" Height="24">
+        <Path Fill="Black" Data="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z" />
+    </Canvas>
+</Viewbox>
 アプリケーションバーとは, 各ページの最上部に常に表示されているバーであり以下の機能を有します.
 
 - ナビゲーションバーの開閉
