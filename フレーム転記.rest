@@ -65,8 +65,6 @@
 .. image:: ./figs/usage/frameEditExP.png
    :align: left
 
-   点群挿入例
-
 モード指定ボタンの右にある |palette| ボタンより任意の色を指定することで,
 入力する点の色を変更することができます.
 
@@ -79,7 +77,6 @@
 .. image:: ./figs/usage/frameEditExPD.png
    :align: left
 
-   点群非活性例
 
 矩形編集モード
 ======================================================
@@ -92,14 +89,12 @@
 .. image:: ./figs/usage/frameEditExR.png
    :align: left
 
-   矩形記述例
 
 記述された矩形をクリックすると矩形の編集が可能になります
 
 .. image:: ./figs/usage/frameEditExRE.png
    :align: left
 
-   矩形編集例 (赤い矩形が編集状態)
 
 編集可能になった矩形は四隅および四辺と, 上辺の際にノードが表示されます.
 これらのノードをマウス操作することで縮小拡大や, 回転を掛けることができます.
@@ -112,8 +107,6 @@
 
 .. image:: ./figs/usage/frameEditExRD.png
    :align: left
-
-   矩形非活性例
 
 
 参照線編集モード
