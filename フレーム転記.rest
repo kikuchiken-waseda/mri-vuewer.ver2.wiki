@@ -31,9 +31,34 @@
 2.  "転記テーブル" から |frame-edit| ボタンを押します.
 3. "解析画面" 上で :kbd:`ctrl + i` を入力 [注1.1]_.
 
+フレーム編集ダイアログは以下のようなダイアログです.
+
+.. image:: ./figs/usage/frameEdit.png
+   :align: left
+
+
 .. [注1.1] ただし事前に 音声アノテーションコンポーネント もしくは 動画表示コンポーネント をクリックしておく必要があります.
 
+編集モード
+======================================================
+
+フレーム編集ダイアログには以下のモードが用意されています.
+
+.. csv-table:: モード一覧
+   :header: "モード名", "アイコン", "説明"
+
+   "点群モード", |circle|, "現在フレーム画像の任意箇所に点を記述します"
+   "矩形モード", |rect|, "現在フレーム画像の任意箇所に矩形を記述します"
+   "参照線モード", |ruler|, "参照線を作成します"
+   "消しゴムモード", |eraser|, "点, 矩形, 参照線を削除します"
+
+
 .. |app| image:: ./figs/icons/apps.png
-.. |frame-edit| image:: ./figs/icons/shape-rectangle-plus.png
+.. |frame-edit| image:: ./figs/icons/selection-drag.png
+.. |rect| image:: ./figs/icons/shape-rectangle-plus.png
+.. |circle| image:: ./figs/icons/shape-circle-plus.png
+.. |ruler| image:: ./figs/icons/ruler-square.png
+.. |eraser| image:: ./figs/icons/eraser.png
+
 .. _MRI-Vuewer: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/
 .. _サイドバー: https://kikuchiken-waseda.github.io/mri-vuewer.ver2/#drawer
